@@ -96,8 +96,8 @@ def stats_card(user: dict, theme: str) -> str:
         run = run + 1 if c else 0
         longest = max(longest, run)
     rows = [
-        ("Contributions (last 12 months)", cc["contributionCalendar"]["totalContributions"]),
-        ("Commits (last 12 months)", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
+        ("Contributions", cc["contributionCalendar"]["totalContributions"]),
+        ("Commits", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
         ("Pull requests", user["pullRequests"]["totalCount"]),
         ("Issues opened", user["issues"]["totalCount"]),
         ("Public repositories", user["repositories"]["totalCount"]),
@@ -169,7 +169,7 @@ def activity_graph(user: dict, theme: str) -> str:
                      for i, c in enumerate(HEAT[theme]))
     lx = W - 96 - 5 * (cell + gap)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{total} contributions in the last year">
-  <title>Contribution calendar, last 12 months</title>
+  <title>Contribution calendar</title>
   <style>{fonts()}
     .title {{ font: 600 34px {SERIF}; fill: {t["ink"]}; }}
     .sub {{ font: 400 19px {SANS}; fill: {t["soft"]}; }}

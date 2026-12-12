@@ -117,7 +117,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-night.svg" />
-  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-day.svg" width="100%" alt="Contribution calendar for the last 12 months" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-day.svg" width="100%" alt="Contribution calendar" />
 </picture>
 
 <a href="https://shubhamyawalkar.vercel.app/">
