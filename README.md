@@ -1,95 +1,208 @@
-<!-- Profile README for github.com/ShubhamY2712 · colours match the portfolio (amber #FFC53D on #0D0B07) -->
+<!-- Profile README for github.com/ShubhamY2712 · Paper & Ink, matching the portfolio (paper #F7F1E7, navy #0D1735, rust #B64927).
+     Art lives in assets/v2 and is drawn by scripts/build_readme_art.py. Every image has a light and a dark version. -->
 
 <a href="https://shubhamyawalkar.vercel.app/">
-  <img src="./assets/header.svg" width="100%" alt="Shubham Yawalkar. I shape and build AI products, end to end." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/hero-dark.svg" />
+    <img src="./assets/v2/hero-light.svg" width="100%" alt="Shubham Yawalkar, AI Product Manager. I shape and build AI products people can trust." />
+  </picture>
 </a>
 
+<p>
+  Product Intern at <b>Pinaka Intelligence</b> and final-year AI &amp; Data Science student. I lead three AI products end to end, from the messy problem to working software: <b>InvAI</b>, <b>CreditSaathi</b> and <b>Groundtruth</b>.
+</p>
 
-<p align="center">
+<p>
+  <sub><b>Product Intern @ Pinaka Intelligence</b> &nbsp;·&nbsp; Open to AI PM / APM roles &nbsp;·&nbsp; Pune, India &nbsp;·&nbsp; 3 products shipped or in progress</sub>
+</p>
+
+<p>
+  <a href="https://shubhamyawalkar.vercel.app/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-work-dark.svg" /><img src="./assets/v2/btn-work-light.svg" height="48" alt="View my work" /></picture></a>&nbsp;
+  <a href="https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-resume-dark.svg" /><img src="./assets/v2/btn-resume-light.svg" height="48" alt="Download resume" /></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/shubham-yawalkar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-linkedin-dark.svg" /><img src="./assets/v2/btn-linkedin-light.svg" height="48" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="mailto:work.shubhamyawalkar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-email-dark.svg" /><img src="./assets/v2/btn-email-light.svg" height="48" alt="Email me" /></picture></a>
+</p>
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-01-dark.svg" /><img src="./assets/v2/title-01-light.svg" alt="Proof" /></picture></h3>
+
+<a href="https://shubhamyawalkar.vercel.app/projects">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/typing-light.svg" />
-    <img src="./assets/typing-dark.svg" width="720" alt="I'm an aspiring AI Product Manager, a Full Stack Developer, a co-author of published AI research." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/proof-dark.svg" />
+    <img src="./assets/v2/proof-light.svg" width="100%" alt="2.4 times more repayers approved, 373 tests passing, 1,800 plus GCCs mapped, 200 volunteers led." />
   </picture>
-</p>
+</a>
 
-<p align="center">
-  <a href="https://shubhamyawalkar.vercel.app/" title="See my portfolio"><img src="./assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>&nbsp;
-  <a href="https://linkedin.com/in/shubham-yawalkar" title="Connect on LinkedIn"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:shubham.yawalkar@adypu.edu.in" title="Send me an email"><img src="./assets/btn-email.svg" height="46" alt="Email" /></a>
-</p>
+<sub>Every number links to its source: <a href="https://shubhamyawalkar.vercel.app/projects?product=creditsaathi">2.4× · CreditSaathi case study</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/InvAi#-testing">373 · InvAI tests</a> &nbsp;·&nbsp; <a href="https://groundtruth-bay.vercel.app">1,800+ · Groundtruth live app</a> &nbsp;·&nbsp; <a href="https://shubhamyawalkar.vercel.app/">200 · Portfolio</a></sub>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<br /><br />
 
-## 👋 About me
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-02-dark.svg" /><img src="./assets/v2/title-02-light.svg" alt="Selected work" /></picture></h3>
 
-<img src="./assets/about.svg" width="100%" alt="I'm a final-year AI and Data Science student at Ajeenkya DY Patil University who enjoys working on both sides of a product: deciding what to build, and building it. Right now I'm founding InvAI, a multi-tenant SaaS for supply-chain intelligence, where I caught a margin shortfall in the AI-tier pricing before launch and redesigned the monetization. I also lead a 4-member team building CreditSaathi, an alternative credit-scoring platform for gig workers and MSMEs, with a built-in fairness audit. Beyond code, I co-authored a published paper on AI's impact on the Indian economy and led 200 volunteers as NSS Outreach Coordinator." />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🚀 What I'm building
+<a href="https://shubhamyawalkar.vercel.app/projects?product=invai">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/card-invai-dark.svg" />
+    <img src="./assets/v2/card-invai-light.svg" width="100%" alt="InvAI: the stockroom that thinks one step ahead. In progress." />
+  </picture>
+</a>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://shubhamyawalkar.vercel.app/invai" title="Read the InvAI case study">
-        <img src="./assets/invai.svg" width="100%" alt="InvAI: AI-powered supply-chain intelligence SaaS. Solo Founder and Product Lead, April 2026 to present. In progress." />
-      </a>
-      <p align="center"><a href="https://shubhamyawalkar.vercel.app/invai"><b>Read the case study →</b></a></p>
-      <details>
-        <summary><kbd>✨ <b>Explore InvAI highlights</b> ▾</kbd></summary>
-        <br />
-        <img src="./assets/highlights-invai.svg" width="100%" alt="InvAI highlights. 11 features, 3 subscription tiers, 4-phase roadmap, 6 critical fixes. Scope: an 11-feature multi-tenant SaaS across 3 subscription tiers, built solo end to end. Pricing: caught a margin shortfall in the premium AI-tier pricing before launch and redesigned the monetization strategy. Architecture: prioritized secure multi-tenant data isolation and a full purchase-order and inventory workflow for franchise-scale customers. Roadmap: sequenced a RAG-based AI assistant as phase 2 of a 4-phase product roadmap. Security: ran a self-directed security review and fixed 6 critical vulnerabilities before any external exposure. Tech: Python, FastAPI, PostgreSQL, Next.js, Claude API, pgvector, LangChain." />
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://shubhamyawalkar.vercel.app/creditsaathi" title="Read the CreditSaathi case study">
-        <img src="./assets/creditsaathi.svg" width="100%" alt="CreditSaathi: AI-driven alternative credit scoring. Team Lead of a 4-member team, August 2026 to present. In progress." />
-      </a>
-      <p align="center"><a href="https://shubhamyawalkar.vercel.app/creditsaathi"><b>Read the case study →</b></a></p>
-      <details>
-        <summary><kbd>✨ <b>Explore CreditSaathi highlights</b> ▾</kbd></summary>
-        <br />
-        <img src="./assets/highlights-creditsaathi.svg" width="100%" alt="CreditSaathi highlights. 4-member team, 2 FinTech niches merged, gig and MSME borrowers, fairness audit built in. Idea: originated the idea and lead a 4-member team from ideation through formal panel evaluation. Market: merged gig-economy credit scoring and MSME alternative-data creditworthiness into one product. Model: chose cross-segment transfer learning to handle data scarcity. Now building (in progress): a peer-relative, cluster-normalized scoring model with a built-in fairness audit and borrower-facing transparency features. Tech: Python, Machine Learning, Transfer Learning." />
-      </details>
-    </td>
-  </tr>
+  <tr><td width="110"><b>Problem</b></td><td>Every expired box is money in the bin. Small shops that outgrew the notebook still lose stock to expiry, oversells and guesswork.</td></tr>
+  <tr><td><b>Decision</b></td><td>Trust first, AI second. I put FEFO selling, exact decimal maths and an append-only stock ledger ahead of the AI Co-Pilot, so the AI sits on numbers people can trust.</td></tr>
+  <tr><td><b>Result</b></td><td>373 automated tests passing. 0 oversells when 300 orders hit at once. A tamper-proof stock ledger.</td></tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<sub><a href="https://shubhamyawalkar.vercel.app/projects?product=invai"><b>Case study ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/InvAi">Repo</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/InvAi#-quick-start">Quick start</a></sub>
 
-## 🧰 Toolbox
+<br /><br />
 
-<img src="./assets/toolbox.svg" width="100%" alt="Toolbox. Product and Strategy: Product Management, Product Strategy, Agile (Scrum), Stakeholder Management, Data Analytics, Figma. Languages: Python, JavaScript, TypeScript, SQL. Frontend: Next.js, React, Tailwind CSS. Backend: FastAPI, Node.js, APIs. Database and Auth: PostgreSQL, Supabase, Authentication and Authorization. AI, ML and Cloud: Machine Learning, RAG, LangChain, Prompt Engineering, AWS. Deployment and Tools: Vercel, Git and GitHub, Vibe Coding. Professional: Team Management, Effective Communication, Collaboration. Also explored: Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Power BI, Docker, Kubernetes, Google Cloud, Redis." />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 📊 GitHub activity
-
-<p align="center">
-  <img height="190" src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats.svg" alt="GitHub stats" />
-  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhamY2712&layout=compact&langs_count=8&bg_color=0D0B07&title_color=FFC53D&text_color=F7F4EE&border_color=2B251A&border_radius=16&card_width=330" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShubhamY2712&background=0D0B07&ring=FFC53D&fire=FFC53D&currStreakLabel=FFC53D&currStreakNum=F7F4EE&sideNums=F7F4EE&sideLabels=ABA396&dates=ABA396&stroke=2B251A&border=2B251A&border_radius=16" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity.svg" alt="Contribution activity over the last 31 days" />
-</p>
-
-<p align="center">
+<a href="https://shubhamyawalkar.vercel.app/projects?product=creditsaathi">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/github-snake-dark.svg" alt="An amber snake eating my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/card-creditsaathi-dark.svg" />
+    <img src="./assets/v2/card-creditsaathi-light.svg" width="100%" alt="CreditSaathi: AI that reads trust where banks see blanks. In progress." />
   </picture>
-</p>
+</a>
 
-<a href="mailto:shubham.yawalkar@adypu.edu.in">
-  <img src="./assets/footer.svg" width="100%" alt="Let's talk. Open to AI Product Manager, Business Analyst and technical AI/ML internships and roles." />
+<table>
+  <tr><td width="110"><b>Problem</b></td><td>Gig workers and small businesses are turned down because they have no credit score, not because they are risky.</td></tr>
+  <tr><td><b>Decision</b></td><td>Fairness gets tested, not assumed. I built the fairness audit into the model from day one and checked approvals across groups before calling it done.</td></tr>
+  <tr><td><b>Result</b></td><td>2.4× more repayers approved at the same default rate (62.4% vs 25.6%). 16× more no-score repayers approved (53.6% vs 3.2%) on 34,974 held-out borrowers. Age gap cut from 7.3 to 3.9 points. Trained and tested on 233,154 real borrowers. Paper submitted to IEEE SANKALP 2027.</td></tr>
+</table>
+
+<sub><a href="https://shubhamyawalkar.vercel.app/projects?product=creditsaathi"><b>Case study ↗</b></a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Creditsaathi">Repo</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Creditsaathi/blob/main/ml/reports/MODEL_CARD.md">Model card</a></sub>
+
+<br /><br />
+
+<a href="https://groundtruth-bay.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/card-groundtruth-dark.svg" />
+    <img src="./assets/v2/card-groundtruth-light.svg" width="100%" alt="Groundtruth: your first India GCC, planned with receipts. Live." />
+  </picture>
+</a>
+
+<table>
+  <tr><td width="110"><b>Problem</b></td><td>Companies choosing their first Global Capability Centre city in India face reports that disagree and numbers with no source.</td></tr>
+  <tr><td><b>Decision</b></td><td>When sources disagree, show both. Never average. Every number links back to where it came from.</td></tr>
+  <tr><td><b>Result</b></td><td>1,800+ GCCs mapped across 11 cities, from 30 public sources, in a live app anyone can try. Built for an AI Product internship challenge.</td></tr>
+</table>
+
+<sub><a href="https://groundtruth-bay.vercel.app"><b>Live app ↗</b></a> &nbsp;·&nbsp; <a href="https://shubhamyawalkar.vercel.app/projects?product=groundtruth">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Groundtruth">Repo</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Groundtruth/blob/main/docs/Groundtruth-deck.pdf">Deck</a></sub>
+
+<br /><br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-03-dark.svg" /><img src="./assets/v2/title-03-light.svg" alt="Decisions I'd make again" /></picture></h3>
+
+| Decision | Context | Trade-off I accepted | What it led to |
+| :-- | :-- | :-- | :-- |
+| **Trust first, AI second**<br /><sub>InvAI</sub> | Shops won't use an AI that sits on wrong stock numbers | The AI Co-Pilot ships last, not first | 373 tests, 0 oversells in 300 orders |
+| **Fairness tested, not assumed**<br /><sub>CreditSaathi</sub> | A credit model can quietly treat groups differently | Slower to ship; accuracy alone wasn't enough | Age gap cut from 7.3 to 3.9 points |
+| **Show both, never average**<br /><sub>Groundtruth</sub> | Public sources give different numbers for the same city | A busier screen instead of one neat figure | Every number traceable to 30 public sources |
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-04-dark.svg" /><img src="./assets/v2/title-04-light.svg" alt="How I work" /></picture></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/how-dark.svg" />
+  <img src="./assets/v2/how-light.svg" width="100%" alt="How I work: Think, Decide, Build, Ship." />
+</picture>
+
+- **Think.** Find the problem behind the problem, from the user's side.
+- **Decide.** Pick what to build and what to leave out, with data and a clear trade-off.
+- **Build.** Ship working software myself, with tests.
+- **Ship.** Put it in front of people, measure, and improve.
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-05-dark.svg" /><img src="./assets/v2/title-05-light.svg" alt="Now, Next, Later" /></picture></h3>
+
+| Now | Next | Later |
+| :-- | :-- | :-- |
+| Product Intern at Pinaka Intelligence<br /><sub>Product, Growth &amp; Technology</sub> | Take InvAI's AI Co-Pilot from plan to pilot | Full-time AI PM / APM role from 2027 |
+| Final year, B.Tech AI &amp; Data Science | Publish CreditSaathi results<br /><sub>IEEE SANKALP 2027</sub> | Grow Groundtruth with more cities and sources |
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-06-dark.svg" /><img src="./assets/v2/title-06-light.svg" alt="Recently shipped" /></picture></h3>
+
+<sub>Updated automatically from my public GitHub activity.</sub>
+
+<!-- shipped:start -->
+| Date | Repo | What shipped |
+| :-- | :-- | :-- |
+| 12 Dec 2026 | **Groundtruth** | [Phase 2: answer-first Plan, navy design system, Ask drawer](https://github.com/ShubhamY2712/Groundtruth/pull/2) |
+| 12 Dec 2026 | **Groundtruth** | [Phase 1: honest Ask answers, tab history, source popovers](https://github.com/ShubhamY2712/Groundtruth/pull/1) |
+| 29 Nov 2026 | **Portfolio** | [Phase 3A: Portfolio page and case studies](https://github.com/ShubhamY2712/Portfolio/pull/4) |
+| 27 Nov 2026 | **Portfolio** | [README: themed rebuild with Shubham's own art](https://github.com/ShubhamY2712/Portfolio/pull/3) |
+| 27 Nov 2026 | **Portfolio** | [README rebuild + new resume + Task 0 tidy](https://github.com/ShubhamY2712/Portfolio/pull/2) |
+<!-- shipped:end -->
+
+<br />
+
+<details>
+  <summary><b>For recruiters: the 30-second brief</b></summary>
+  <br />
+
+| | |
+| :-- | :-- |
+| **Looking for** | AI Product Manager, Associate PM or Product Analyst roles, internships and full-time, from 2027 |
+| **Now** | Product Intern, Pinaka Intelligence (Oct 2026 – Present) |
+| **Building** | InvAI, CreditSaathi, Groundtruth (Apr 2026 – Present) |
+| **Education** | B.Tech in AI &amp; Data Science, Ajeenkya DY Patil University, Pune |
+| **Research** | Co-author, "The Impact of AI in the Indian Economy" (Sep 2025) |
+| **Strengths** | Product discovery, PRDs, prioritisation, metrics, ML evaluation, full-stack build |
+| **Resume** | [One-click PDF](https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf) |
+| **Email** | [work.shubhamyawalkar@gmail.com](mailto:work.shubhamyawalkar@gmail.com) |
+
+</details>
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-07-dark.svg" /><img src="./assets/v2/title-07-light.svg" alt="Research &amp; recognition" /></picture></h3>
+
+- **Co-author**, "The Impact of AI in the Indian Economy" · Sep 2025
+- **CreditSaathi paper** submitted to IEEE SANKALP 2027
+- **Best Social Impact Award** · HackVerse Hackathon, 2025
+- **First Prize, Nukkad Natak** · NSS camp, led the street play, 2025–26
+- **Innovation and Creativity Award** · ADYPU NSS Unit, 2024–25
+- **Outreach Coordinator, NSS** · led 200 volunteers, 2025–26
+- **President, Literature Club** · 2023–25
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-08-dark.svg" /><img src="./assets/v2/title-08-light.svg" alt="Toolbox" /></picture></h3>
+
+| | |
+| :-- | :-- |
+| **Product** | Discovery, PRDs, roadmaps, prioritisation, metrics and A/B thinking, Figma |
+| **AI / ML** | Python, XGBoost, scikit-learn, Optuna, fairness audits, RAG, LangChain, prompt engineering |
+| **Build** | TypeScript, Next.js, React, Tailwind CSS, Node.js, FastAPI, PostgreSQL, Supabase, Vercel, AWS |
+| **Data** | SQL, Pandas, Power BI |
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-09-dark.svg" /><img src="./assets/v2/title-09-light.svg" alt="Build activity" /></picture></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-light.svg" width="100%" alt="Build activity from my public GitHub: commits, pull requests, issues, public repositories and contributions over the last 12 months." />
+</picture>
+
+<br /><br />
+
+<a href="mailto:work.shubhamyawalkar@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/footer-dark.svg" />
+    <img src="./assets/v2/footer-light.svg" width="100%" alt="Let's build what people trust. From a messy problem to a product people trust." />
+  </picture>
 </a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShubhamY2712&label=Profile%20views&color=FFC53D&labelColor=15120B&style=flat-square" alt="Profile views" />
+  <a href="mailto:work.shubhamyawalkar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-email-dark.svg" /><img src="./assets/v2/btn-email-light.svg" height="48" alt="Email me" /></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/shubham-yawalkar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-linkedin-dark.svg" /><img src="./assets/v2/btn-linkedin-light.svg" height="48" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="https://shubhamyawalkar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-portfolio-dark.svg" /><img src="./assets/v2/btn-portfolio-light.svg" height="48" alt="Portfolio" /></picture></a>&nbsp;
+  <a href="https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-resume-dark.svg" /><img src="./assets/v2/btn-resume-light.svg" height="48" alt="Download resume" /></picture></a>
 </p>
+
+<p align="center"><sub><a href="mailto:work.shubhamyawalkar@gmail.com">work.shubhamyawalkar@gmail.com</a></sub></p>
