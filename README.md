@@ -198,6 +198,8 @@
   </picture>
 </a>
 
+<br />
+
 <p align="center">
   <a href="mailto:work.shubhamyawalkar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-email-dark.svg" /><img src="./assets/v2/btn-email-light.svg" height="48" alt="Email me" /></picture></a>&nbsp;
   <a href="https://linkedin.com/in/shubham-yawalkar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/btn-linkedin-dark.svg" /><img src="./assets/v2/btn-linkedin-light.svg" height="48" alt="LinkedIn" /></picture></a>&nbsp;
