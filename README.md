@@ -38,8 +38,8 @@
 </a>
 
 <p>
-  <a href="https://shubhamyawalkar.vercel.app/work/invai"><b>Case study</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShubhamY2712/InvAi"><b>Code</b></a>
+  <a href="https://shubhamyawalkar.vercel.app/work/invai" title="Case study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-case-night.svg" /><img src="./assets/btn-case-day.svg" height="44" alt="Case study" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/InvAi" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
 </p>
 
 <details>
@@ -58,9 +58,9 @@
 </a>
 
 <p>
-  <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi"><b>Case study</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShubhamY2712/Creditsaathi"><b>Code</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShubhamY2712/Creditsaathi/blob/main/ml/reports/MODEL_CARD.md"><b>Model card</b></a>
+  <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi" title="Case study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-case-night.svg" /><img src="./assets/btn-case-day.svg" height="44" alt="Case study" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/Creditsaathi" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/Creditsaathi/blob/main/ml/reports/MODEL_CARD.md" title="Model card"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-model-night.svg" /><img src="./assets/btn-model-day.svg" height="44" alt="Model card" /></picture></a>
 </p>
 
 <details>
@@ -79,9 +79,9 @@
 </a>
 
 <p>
-  <a href="https://shubhamyawalkar.vercel.app/work/groundtruth"><b>Case study</b></a> &nbsp;·&nbsp;
-  <a href="https://groundtruth-bay.vercel.app"><b>Live app</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/ShubhamY2712/Groundtruth"><b>Code</b></a>
+  <a href="https://shubhamyawalkar.vercel.app/work/groundtruth" title="Case study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-case-night.svg" /><img src="./assets/btn-case-day.svg" height="44" alt="Case study" /></picture></a>
+  <a href="https://groundtruth-bay.vercel.app" title="Live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-night.svg" /><img src="./assets/btn-live-day.svg" height="44" alt="Live app" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/Groundtruth" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
 </p>
 
 <details>
