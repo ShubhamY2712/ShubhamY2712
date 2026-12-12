@@ -6,8 +6,7 @@
     <img src="./assets/hero-day.svg" width="100%" alt="Shubham Yawalkar, AI Product Manager, Full Stack Developer and AI Builder. I shape and build AI products people can trust. Think like a user. Decide like a PM. Build like a developer." />
   </picture>
 </a>
-
-<br />
+<br /><br />
 
 <p align="center">
   <a href="https://shubhamyawalkar.vercel.app/" title="See my portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-night.svg" /><img src="./assets/btn-portfolio-day.svg" height="44" alt="Portfolio" /></picture></a>
