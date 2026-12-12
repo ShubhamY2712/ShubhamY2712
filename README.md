@@ -193,11 +193,11 @@ What I bring to a team: product discovery and PRDs, prioritisation and metrics, 
 <!-- shipped:start -->
 | Date | Repo | What shipped |
 | :-- | :-- | :-- |
+| 12 Dec 2026 | **Groundtruth** | [Phase 3: dark mode, free Gemini answers in Ask, polish and accessibility](https://github.com/ShubhamY2712/Groundtruth/pull/3) |
 | 12 Dec 2026 | **Groundtruth** | [Phase 2: answer-first Plan, navy design system, Ask drawer](https://github.com/ShubhamY2712/Groundtruth/pull/2) |
 | 12 Dec 2026 | **Groundtruth** | [Phase 1: honest Ask answers, tab history, source popovers](https://github.com/ShubhamY2712/Groundtruth/pull/1) |
-| 29 Nov 2026 | **Portfolio** | [Phase 3A: Portfolio page and case studies](https://github.com/ShubhamY2712/Portfolio/pull/4) |
-| 27 Nov 2026 | **Portfolio** | [README: themed rebuild with Shubham's own art](https://github.com/ShubhamY2712/Portfolio/pull/3) |
-| 27 Nov 2026 | **Portfolio** | [README rebuild + new resume + Task 0 tidy](https://github.com/ShubhamY2712/Portfolio/pull/2) |
+| 11 Dec 2026 | **cinemate** | [Released CineMate v3.6.3](https://github.com/ShubhamY2712/cinemate/releases/tag/v3.6.3) |
+| 09 Dec 2026 | **cinemate** | [Released CineMate v3.6.2](https://github.com/ShubhamY2712/cinemate/releases/tag/v3.6.2) |
 <!-- shipped:end -->
 
 <br />
