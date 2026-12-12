@@ -77,9 +77,7 @@
 </picture>
 
 <p>
-  <a href="https://cinemate-shubham.vercel.app/" title="CineMate live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" height="44" alt="CineMate live app" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-radar#readme" title="Content Radar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-forge#readme" title="Content Forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge" /></picture></a>
+  <a href="https://cinemate-shubham.vercel.app/" title="CineMate live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" width="33%" alt="CineMate live app" /></picture></a><a href="https://github.com/ShubhamY2712/content-radar#readme" title="Content Radar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" width="33%" alt="Content Radar" /></picture></a><a href="https://github.com/ShubhamY2712/content-forge#readme" title="Content Forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" width="33%" alt="Content Forge" /></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-night.svg" /><img src="./assets/divider-day.svg" width="100%" alt="" /></picture>
