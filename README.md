@@ -49,7 +49,7 @@
 
 <p>
   <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi" title="Case study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-case-night.svg" /><img src="./assets/btn-case-day.svg" height="44" alt="Case study" /></picture></a>
-  <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi" title="Live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-night.svg" /><img src="./assets/btn-live-day.svg" height="44" alt="Live app" /></picture></a>
+  <a href="https://creditsaathi-rho.vercel.app" title="Live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-night.svg" /><img src="./assets/btn-live-day.svg" height="44" alt="Live app" /></picture></a>
   <a href="https://github.com/ShubhamY2712/Creditsaathi" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
   <a href="https://github.com/ShubhamY2712/Creditsaathi/blob/main/ml/reports/MODEL_CARD.md" title="Model card"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-model-night.svg" /><img src="./assets/btn-model-day.svg" height="44" alt="Model card" /></picture></a>
 </p>
@@ -77,9 +77,9 @@
 </picture>
 
 <p>
-  <a href="https://github.com/ShubhamY2712/cinemate" title="CineMate code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" height="44" alt="CineMate code" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-radar" title="Content Radar code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar code" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-forge" title="Content Forge code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge code" /></picture></a>
+  <a href="https://cinemate-shubham.vercel.app/" title="CineMate live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" height="44" alt="CineMate live app" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-radar#readme" title="Content Radar README"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar README" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-forge#readme" title="Content Forge README"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge README" /></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-night.svg" /><img src="./assets/divider-day.svg" width="100%" alt="" /></picture>
