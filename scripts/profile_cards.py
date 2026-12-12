@@ -1,12 +1,11 @@
 """Draws the live cards for the profile README, each in a light and a dark version:
 
-  stats-*.svg      build activity: commits, pull requests, issues, repos, contributions
-  activity-*.svg   contribution graph for the last 12 months, with streaks
+  activity-*.svg   contribution graph for the last 12 months
   languages-*.svg  languages across my public repositories, by code size
 
 Run by .github/workflows/profile.yml with the workflow's built-in GITHUB_TOKEN, so nothing
 depends on third-party card services. It reuses the drawing helpers and embedded fonts of
-scripts/build_readme_art.py, so the cards match the rest of the Paper & Ink art.
+scripts/build_readme_art.py, so the cards match the rest of the art.
 
 Usage: python3 scripts/profile_cards.py <output-folder>
 Set MOCK_DATA=<file.json> to draw from saved data instead of calling GitHub.
@@ -17,7 +16,7 @@ import os
 import sys
 import urllib.request
 
-from build_readme_art import M, THEMES, W, Svg, measure
+from build_readme_art import THEMES, W, Svg, measure
 
 USER = os.environ.get("GH_USER", "ShubhamY2712")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -26,15 +25,11 @@ SKIP_LANGUAGES = {"Jupyter Notebook"}  # notebooks are mostly output cells, so t
 QUERY = """
 query($login: String!) {
   user(login: $login) {
-    pullRequests { totalCount }
-    issues { totalCount }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
       nodes { name languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } }
     }
     contributionsCollection {
-      totalCommitContributions
-      restrictedContributionsCount
       contributionCalendar { totalContributions weeks { contributionDays { contributionCount date weekday } } }
     }
   }
@@ -43,13 +38,13 @@ query($login: String!) {
 
 # Contribution ramp, from no activity to the busiest days. Rust, like the rest of the art.
 RAMP = {
-    "light": ["#EDE4D3", "#E9C3AE", "#D98E6E", "#B64927", "#7E2E16"],
-    "dark": ["#1C2853", "#5A3A3E", "#94523F", "#E07A55", "#F4B79A"],
+    "light": ["#F0ECE5", "#EBC6B2", "#D98E6E", "#B64927", "#7E2E16"],
+    "dark": ["#1E242C", "#5A3A3E", "#94523F", "#E07A55", "#F4B79A"],
 }
 # Language colours: the portfolio palette first, then a quiet grey for everything else.
 LANG = {
-    "light": ["#B64927", "#0D1735", "#214F43", "#D7BE93", "#5A6178", "#B5AA97"],
-    "dark": ["#E07A55", "#F7F1E7", "#6FB59E", "#C9A96E", "#B9BCCB", "#7D86A8"],
+    "light": ["#B64927", "#0D1735", "#2F6B4F", "#D7BE93", "#7A8190", "#C9C2B6"],
+    "dark": ["#E8845F", "#F2EEE6", "#6FB59E", "#C9A96E", "#9AA1AC", "#5B636E"],
 }
 
 
@@ -68,46 +63,6 @@ def fetch() -> dict:
     if payload.get("errors") or not payload.get("data", {}).get("user"):
         raise SystemExit(f"GitHub API error: {payload.get('errors')}")
     return payload["data"]["user"]
-
-
-def fmt(n: int) -> str:
-    return f"{n / 1000:.1f}k" if n >= 10000 else f"{n:,}"
-
-
-def eyebrow(s: Svg, text: str, y: int = 54) -> None:
-    s.text(M, y, text, "I", 13, 600, "rust", ls=1.3)
-
-
-# ---------- build activity ----------
-
-def stats_card(user: dict, t: dict) -> Svg:
-    cc = user["contributionsCollection"]
-    total = cc["contributionCalendar"]["totalContributions"]
-    rows = [
-        ("Commits, last 12 months", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
-        ("Pull requests", user["pullRequests"]["totalCount"]),
-        ("Issues opened", user["issues"]["totalCount"]),
-        ("Public repositories", user["repositories"]["totalCount"]),
-    ]
-    label = f"Build activity: {total:,} contributions in the last 12 months. " + ". ".join(f"{k}: {v:,}" for k, v in rows) + "."
-    s = Svg(W, 250, label, t)
-    s.card(18)
-    s.rise()
-    eyebrow(s, "FROM MY PUBLIC GITHUB")
-    for i, (name, value) in enumerate(rows):
-        y = 106 + i * 32
-        s.add(f'<g class="rise" style="animation-delay:{0.1 + i * 0.1:.2f}s">')
-        s.text(M, y, name, "I", 15, 400, "soft")
-        s.add(f'<line x1="290" x2="520" y1="{y - 4}" y2="{y - 4}" stroke="{t["line"]}" stroke-dasharray="1 5" stroke-linecap="round"/>')
-        s.text(560, y, fmt(value), "F", 21, 600, anchor="end")
-        s.add("</g>")
-    s.add(f'<line x1="620" x2="620" y1="44" y2="206" stroke="{t["line"]}"/>')
-    s.add('<g class="rise" style="animation-delay:.5s">')
-    s.text(660, 132, fmt(total), "F", 64, 600, "rust")
-    s.text(662, 162, "contributions in the", "I", 14, 400, "soft")
-    s.text(662, 182, "last 12 months", "I", 14, 400, "soft")
-    s.add("</g>")
-    return s
 
 
 # ---------- contribution graph ----------
@@ -142,44 +97,27 @@ def activity_card(user: dict, t: dict, theme: str) -> Svg:
     days = [d for w in weeks for d in w["contributionDays"]]
     shade = levels(days)
     longest, current = streaks(days)
-    active = sum(1 for d in days if d["contributionCount"])
+    total = cal["totalContributions"]
     ramp = RAMP[theme]
 
-    cell, gap = 11, 3
+    cell, gap = 13, 3
     step = cell + gap
-    x0 = W - M - len(weeks) * step + gap  # right-aligned, so the newest week sits at the edge
-    y0 = 104
-    label = (f"Contribution graph: {cal['totalContributions']:,} contributions in the last 12 months, "
-             f"active on {active} days. Longest streak {longest} days, current streak {current} days.")
-    s = Svg(W, 262, label, t)
-    s.card(18)
-    s.rise()
-    eyebrow(s, "CONTRIBUTIONS, LAST 12 MONTHS")
-
-    # month labels, over the first week of each month
-    for i, w in enumerate(weeks):
+    x0 = W - len(weeks) * step + gap  # right-aligned, so the newest week sits at the edge
+    y0 = 26
+    label = (f"Contribution graph: {total:,} contributions in the last 12 months. "
+             f"Longest streak {longest} days, current streak {current} days.")
+    s = Svg(W, y0 + 7 * step + 44, label, t)
+    for i, w in enumerate(weeks):  # month names, over the first week of each month
         first = dt.date.fromisoformat(w["contributionDays"][0]["date"])
         if first.day <= 7 and i < len(weeks) - 2:
-            s.text(x0 + i * step, y0 - 12, first.strftime("%b"), "I", 12, 400, "soft")
+            s.text(x0 + i * step, y0 - 10, first.strftime("%b"), "I", 12, 400, "soft")
     for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-        s.text(x0 - 10, y0 + row * step + 9, name, "I", 11, 400, "soft", anchor="end")
-
+        s.text(x0 - 8, y0 + row * step + 10, name, "I", 11, 400, "soft", anchor="end")
     for i, w in enumerate(weeks):
-        s.add(f'<g class="rise" style="animation-delay:{0.05 + i * 0.012:.3f}s">')
         for d in w["contributionDays"]:
-            y = y0 + d["weekday"] * step
-            s.add(f'<rect x="{x0 + i * step}" y="{y}" width="{cell}" height="{cell}" rx="2.5" fill="{ramp[shade.get(d["date"], 0)]}">'
+            s.add(f'<rect x="{x0 + i * step}" y="{y0 + d["weekday"] * step}" width="{cell}" height="{cell}" rx="3" fill="{ramp[shade.get(d["date"], 0)]}">'
                   f'<title>{d["contributionCount"]} on {d["date"]}</title></rect>')
-        s.add("</g>")
-
-    base = y0 + 7 * step + 40
-    s.text(M, base, f"Longest streak {longest} days  ·  Current streak {current} days  ·  Active on {active} days", "I", 13, 500, "soft")
-    more_x = W - M - measure("More", "I", 12, 400)
-    lx = more_x - 8 - 5 * 15 + 4
-    s.text(lx - 8, base, "Less", "I", 12, 400, "soft", anchor="end")
-    for k, c in enumerate(ramp):
-        s.add(f'<rect x="{lx + k * 15:.1f}" y="{base - 10}" width="{cell}" height="{cell}" rx="2.5" fill="{c}"/>')
-    s.text(more_x, base, "More", "I", 12, 400, "soft")
+    s.text(0, y0 + 7 * step + 36, f"{total:,} contributions in the last year  ·  longest streak {longest} days", "I", 14, 400, "soft")
     return s
 
 
@@ -207,31 +145,22 @@ def languages_card(user: dict, t: dict, theme: str) -> Svg:
     total = total or 1
     shares = [(name, size / total * 100) for name, size in langs]
     label = f"Languages across {repos} public repositories, by code size: " + ", ".join(f"{n} {p:.1f}%" for n, p in shares) + "."
-    s = Svg(W, 236, label, t)
-    s.card(18)
-    s.rise()
-    eyebrow(s, "LANGUAGES ACROSS MY PUBLIC REPOS")
-    s.text(W - M, 56, f"{repos} repositories", "F", 22, 600, anchor="end")
-
-    # one stacked bar, with a hairline gap between languages
-    bw, by, bh = W - 2 * M, 84, 14
-    s.add(f'<clipPath id="bar"><rect x="{M}" y="{by}" width="{bw}" height="{bh}" rx="7"/></clipPath><g clip-path="url(#bar)" class="rise">')
-    x = M
+    s = Svg(W, 74, label, t)
+    bh = 10  # one stacked bar, with a hairline gap between languages
+    s.add(f'<clipPath id="bar"><rect width="{W}" height="{bh}" rx="5"/></clipPath><g clip-path="url(#bar)">')
+    x = 0
     for k, (name, pct) in enumerate(shares):
-        w = bw * pct / 100
-        s.add(f'<rect x="{x:.2f}" y="{by}" width="{max(w - 2, 1):.2f}" height="{bh}" fill="{LANG[theme][k]}"/>')
+        w = W * pct / 100
+        s.add(f'<rect x="{x:.2f}" width="{max(w - 2, 1):.2f}" height="{bh}" fill="{LANG[theme][k]}"/>')
         x += w
     s.add("</g>")
-
-    col = (W - 2 * M) / 3
+    cx = 0  # legend: one row, each entry as wide as its words
     for k, (name, pct) in enumerate(shares):
-        cx, cy = M + (k % 3) * col, 142 + (k // 3) * 44
-        s.add(f'<g class="rise" style="animation-delay:{0.15 + k * 0.08:.2f}s">')
-        s.add(f'<circle cx="{cx + 6}" cy="{cy - 5}" r="6" fill="{LANG[theme][k]}"/>')
-        s.text(cx + 22, cy, name, "I", 15, 500)
-        s.text(cx + col - 24, cy, f"{pct:.1f}%", "F", 18, 600, "soft", anchor="end")
-        s.add("</g>")
-    s.text(M, 216, "By code size. Jupyter notebooks are left out, since their output cells would swamp the real code.", "I", 12, 400, "soft")
+        nw, share = measure(name, "I", 15, 500), f"{pct:.1f}%"
+        s.add(f'<circle cx="{cx + 5}" cy="52" r="5" fill="{LANG[theme][k]}"/>')
+        s.text(cx + 16, 57, name, "I", 15, 500)
+        s.text(cx + 16 + nw + 7, 57, share, "I", 15, 400, "soft")
+        cx += 16 + nw + 7 + measure(share, "I", 15, 400) + 30
     return s
 
 
@@ -240,11 +169,11 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     user = fetch()
     for theme, t in THEMES.items():
-        cards = {"stats": stats_card(user, t), "activity": activity_card(user, t, theme), "languages": languages_card(user, t, theme)}
+        cards = {"activity": activity_card(user, t, theme), "languages": languages_card(user, t, theme)}
         for name, svg in cards.items():
             with open(os.path.join(out_dir, f"{name}-{theme}.svg"), "w", encoding="utf-8") as f:
                 f.write(svg.render())
-    print("Wrote stats, activity and languages cards to", out_dir)
+    print("Wrote activity and languages cards to", out_dir)
 
 
 if __name__ == "__main__":

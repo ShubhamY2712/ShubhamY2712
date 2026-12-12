@@ -1,8 +1,5 @@
-# Keeps the live parts of README.md fresh:
-#   - the build-activity, contribution-graph and languages cards (from scripts/profile_cards.py),
-#     published to the "output" branch next to the files already there
-#   - the "Recently shipped" list inside README.md (from scripts/shipped_log.py),
-#     committed only when something new has shipped
+# Keeps the live cards in README.md fresh: the contribution graph and the languages card
+# (from scripts/profile_cards.py), published to the "output" branch next to the files already there.
 # Runs every 12 hours, on every push to main, and on demand (Actions tab -> Profile -> Run workflow).
 name: Profile
 
@@ -11,7 +8,7 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, readme-v3]  # readme-v3 only while it is being previewed
 
 concurrency: profile
 
@@ -35,6 +32,10 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
 
+      - name: Name preview cards apart from the live ones
+        if: github.ref_name != 'main'
+        run: for f in dist/*.svg; do mv "$f" "${f%.svg}-next.svg"; done
+
       - name: Publish them to the output branch
         run: |
           git config --global user.name "github-actions[bot]"
@@ -47,16 +48,3 @@ jobs:
           if git diff --cached --quiet; then echo "Cards unchanged."; exit 0; fi
           git commit -m "Update the live profile cards"
           git push origin HEAD:output
-
-      - name: Update the Recently shipped list
-        run: python3 scripts/shipped_log.py README.md
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GH_USER: ${{ github.repository_owner }}
-
-      - name: Commit the list if it changed
-        run: |
-          if git diff --quiet README.md; then echo "Nothing new shipped."; exit 0; fi
-          git commit -m "Update the Recently shipped list" README.md
-          git pull --rebase
-          git push
