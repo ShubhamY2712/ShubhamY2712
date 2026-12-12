@@ -173,7 +173,7 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-08-dark.svg" /><img src="./assets/v2/title-08-light.svg" alt="Toolbox" /></picture></h3>
 
-| | |
+| Area | Tools |
 | :-- | :-- |
 | **Product** | Discovery, PRDs, roadmaps, prioritisation, metrics and A/B thinking, Figma |
 | **AI / ML** | Python, XGBoost, scikit-learn, Optuna, fairness audits, RAG, LangChain, prompt engineering |
