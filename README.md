@@ -73,13 +73,13 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/more-night.svg" />
-  <img src="./assets/more-day.svg" width="100%" alt="CineMate: an AI OTT watchlist curator for India that ranks shows by your taste and only recommends what's really on Indian platforms. Content Radar + Forge: two AI agents. Radar benchmarks competitors' ads on 54 creative parameters and suggests ideas; Forge turns an idea into a short ad video." />
+  <img src="./assets/more-day.svg" width="100%" alt="CineMate: an AI OTT watchlist curator for India that ranks shows by your taste and only recommends what's really on Indian platforms. Content Radar: an AI research agent that benchmarks a brand's competitors' ads and posts on 54 creative parameters and recommends content ideas. Content Forge: an AI agent that turns a Content Radar idea into a short ad video; planning and sourcing are built, production is next." />
 </picture>
 
 <p>
   <a href="https://cinemate-shubham.vercel.app/" title="CineMate live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" height="44" alt="CineMate live app" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-radar#readme" title="Content Radar README"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar README" /></picture></a>
-  <a href="https://github.com/ShubhamY2712/content-forge#readme" title="Content Forge README"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge README" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-radar#readme" title="Content Radar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-forge#readme" title="Content Forge"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge" /></picture></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-night.svg" /><img src="./assets/divider-day.svg" width="100%" alt="" /></picture>
@@ -118,10 +118,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-night.svg" />
-  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-day.svg" width="100%" alt="Contribution activity over the last 31 days" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-day.svg" width="100%" alt="Contribution calendar for the last 12 months" />
 </picture>
-
-<br />
 
 <a href="https://shubhamyawalkar.vercel.app/">
   <picture>

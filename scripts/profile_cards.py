@@ -1,4 +1,4 @@
-"""Generates the GitHub stats card and contribution graph for the profile README,
+"""Generates the GitHub stats card and contribution calendar for the profile README,
 in a day and a night version that match the portfolio (paper and ink by day, navy at night).
 
 Run by .github/workflows/snake.yml. Uses only the Python standard library and the
@@ -124,57 +124,58 @@ def stats_card(user: dict, theme: str) -> str:
 """
 
 
+HEAT = {  # five steps from empty to busiest, in the portfolio palette
+    "day": ["#EFE7D8", "#F1C9B5", "#E39A78", "#C9643F", "#92381F"],
+    "night": ["#101C38", "#4A2E35", "#7E4638", "#B85E40", "#E8946F"],
+}
+
+
 def activity_graph(user: dict, theme: str) -> str:
+    """The past year of contributions as a calendar heatmap, one square per day."""
     t = THEMES[theme]
-    days = [d for w in user["contributionsCollection"]["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
-    days = days[-31:]
-    counts = [d["contributionCount"] for d in days]
-    W, H = 1200, 360
-    L, R, T, B = 80, 50, 100, 296
-    top = max(4, max(counts))
-    step = (W - L - R) / (len(days) - 1)
-    pts = [(L + i * step, B - (c / top) * (B - T)) for i, c in enumerate(counts)]
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"][-53:]
+    total = user["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    counts = [d["contributionCount"] for w in weeks for d in w["contributionDays"]]
+    busiest = max(counts) if counts else 0
+    cell, gap = 15, 4
+    W = 1200
+    x0, y0 = W - 44 - len(weeks) * (cell + gap) + gap, 112
+    H = y0 + 7 * (cell + gap) + 84
 
-    def smooth(points: list) -> str:
-        d = f"M{points[0][0]:.1f},{points[0][1]:.1f}"
-        for (x0, y0), (x1, y1) in zip(points, points[1:]):
-            cx = (x0 + x1) / 2
-            d += f" C{cx:.1f},{y0:.1f} {cx:.1f},{y1:.1f} {x1:.1f},{y1:.1f}"
-        return d
+    def level(c: int) -> int:
+        if c == 0 or busiest == 0:
+            return 0
+        return min(4, 1 + int(3 * c / busiest))
 
-    line = smooth(pts)
-    area = line + f" L{pts[-1][0]:.1f},{B} L{pts[0][0]:.1f},{B} Z"
-    grid = "".join(
-        f'<line x1="{L}" x2="{W - R}" y1="{B - f * (B - T):.1f}" y2="{B - f * (B - T):.1f}" stroke="{t["line"]}" stroke-dasharray="3 7"/>'
-        f'<text x="{L - 16}" y="{B - f * (B - T) + 6:.1f}" class="ax" text-anchor="end">{round(top * f)}</text>'
-        for f in (0, 0.5, 1)
-    )
-    labels = "".join(
-        f'<text x="{pts[i][0]:.1f}" y="{B + 34}" class="ax" text-anchor="middle">{dt.date.fromisoformat(days[i]["date"]).strftime("%d %b")}</text>'
-        for i in range(0, len(days), 5)
-    )
-    dots = "".join(
-        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{5 if counts[i] else 3.5}" fill="{t["rust"] if counts[i] else t["line"]}"/>'
-        for i, (x, y) in enumerate(pts)
-    )
-    total = sum(counts)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{total} contributions in the last 31 days">
-  <title>Contribution activity, last 31 days</title>
-  <defs>
-    <linearGradient id="a" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="{t["rust"]}" stop-opacity=".32"/><stop offset="1" stop-color="{t["rust"]}" stop-opacity="0"/></linearGradient>
-  </defs>
+    cells, months, last_month = [], [], None
+    for wi, w in enumerate(weeks):
+        for d in w["contributionDays"]:
+            day = dt.date.fromisoformat(d["date"])
+            x = x0 + wi * (cell + gap)
+            y = y0 + ((day.weekday() + 1) % 7) * (cell + gap)
+            cells.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="4" fill="{HEAT[theme][level(d["contributionCount"])]}"/>')
+        first = dt.date.fromisoformat(w["contributionDays"][0]["date"])
+        if first.month != last_month and wi < len(weeks) - 2:
+            months.append(f'<text x="{x0 + wi * (cell + gap)}" y="{y0 - 14}" class="ax">{first.strftime("%b")}</text>')
+            last_month = first.month
+    days = "".join(f'<text x="{x0 - 12}" y="{y0 + r * (cell + gap) + 12}" class="ax" text-anchor="end">{n}</text>'
+                   for r, n in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
+    ly = y0 + 7 * (cell + gap) + 34
+    legend = "".join(f'<rect x="{W - 96 - (5 - i) * (cell + gap) + gap}" y="{ly - 13}" width="{cell}" height="{cell}" rx="4" fill="{c}"/>'
+                     for i, c in enumerate(HEAT[theme]))
+    lx = W - 96 - 5 * (cell + gap)
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{total} contributions in the last year">
+  <title>Contribution calendar, last 12 months</title>
   <style>{fonts()}
     .title {{ font: 600 34px {SERIF}; fill: {t["ink"]}; }}
     .sub {{ font: 400 19px {SANS}; fill: {t["soft"]}; }}
-    .ax {{ font: 400 17px {SANS}; fill: {t["soft"]}; }}
+    .ax {{ font: 400 16px {SANS}; fill: {t["soft"]}; }}
   </style>
   {frame(t, W, H)}
-  <text x="44" y="64" class="title">Contribution activity</text>
-  <text x="{W - R}" y="62" class="sub" text-anchor="end">{total} contributions in the last 31 days</text>
-  {grid}{labels}
-  <path d="{area}" fill="url(#a)"/>
-  <path d="{line}" fill="none" stroke="{t["rust"]}" stroke-width="3.5" stroke-linecap="round"/>
-  {dots}
+  <text x="44" y="64" class="title">Contribution calendar</text>
+  <text x="{W - 44}" y="62" class="sub" text-anchor="end">{total} contributions in the last year</text>
+  {''.join(months)}{days}{''.join(cells)}
+  <text x="{lx - 10}" y="{ly}" class="ax" text-anchor="end">Less</text>{legend}<text x="{W - 88}" y="{ly}" class="ax">More</text>
 </svg>
 """
 
