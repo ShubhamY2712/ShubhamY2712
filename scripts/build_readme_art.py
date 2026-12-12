@@ -5,7 +5,8 @@ and the README picks the right one with a <picture> element. Fraunces and Inter 
 embedded as small subsets, so the art looks the same on every device.
 
 Run it again after changing any copy below. It needs fonttools and brotli on your own
-computer (pip install fonttools brotli); the GitHub Action never runs it.
+computer (pip install fonttools brotli). The GitHub Action reuses its drawing helpers
+for the live cards (scripts/profile_cards.py) but never redraws these files.
 
 Usage: python3 scripts/build_readme_art.py
 """
@@ -314,8 +315,63 @@ def footer(t) -> Svg:
     return s
 
 
-TITLES = ["Proof", "Selected work", "Decisions I’d make again", "How I work", "Now · Next · Later",
-          "Recently shipped", "Research & recognition", "Toolbox", "Build activity"]
+def about(t, theme) -> Svg:
+    """The portfolio's hero scene (me at my desk, sketching wireframes), framed like the cards."""
+    with open(os.path.join(OUT, "art", f"about-{theme}.webp"), "rb") as f:
+        data = base64.b64encode(f.read()).decode()
+    h = round(W * 788 / 1400)
+    s = Svg(W, h, "Illustration from my portfolio: me at my desk, sketching product wireframes.", t)
+    s.add(f'<clipPath id="r"><rect width="{W}" height="{h}" rx="18"/></clipPath>'
+          f'<image width="{W}" height="{h}" clip-path="url(#r)" preserveAspectRatio="xMidYMid slice" href="data:image/webp;base64,{data}"/>'
+          f'<rect x=".5" y=".5" width="{W - 1}" height="{h - 1}" rx="18" fill="none" stroke="{t["line"]}"/>')
+    return s
+
+
+def skills(t) -> Svg:
+    """Skill chips, one row of groups after another; rows wrap inside the card."""
+    x0, x1, ch, gap, rgap = 210, W - M, 32, 8, 10
+    layout, y = [], 44
+    for label, chips in SKILLS:
+        rows, x, cy = [], x0, y
+        for chip in chips:
+            w = 15 + measure(chip, "I", 14, 500) + 15
+            if x + w > x1:
+                x, cy = x0, cy + ch + rgap
+            rows.append((chip, x, cy, w))
+            x += w + gap
+        layout.append((label, y, rows))
+        y = cy + ch + 26
+    alt = "My skills. " + " ".join(f"{label.title()}: {', '.join(chips)}." for label, chips in SKILLS)
+    s = Svg(W, y - 26 + 44, alt, t)
+    s.card(18)
+    s.rise()
+    for i, (label, gy, rows) in enumerate(layout):
+        if i:
+            s.add(f'<line x1="{M}" x2="{W - M}" y1="{gy - 13}" y2="{gy - 13}" stroke="{t["line"]}"/>')
+        s.add(f'<g class="rise" style="animation-delay:{0.08 + i * 0.08:.2f}s">')
+        s.text(M, gy + 21, label, "I", 13, 600, "rust", ls=1.3)
+        for chip, x, cy, w in rows:
+            s.add(f'<rect x="{x:.1f}" y="{cy}" width="{w:.1f}" height="{ch}" rx="{ch / 2}" fill="{t["ivory"]}" stroke="{t["line"]}"/>')
+            s.text(x + w / 2, cy + 20.5, chip, "I", 14, 500, anchor="middle")
+        s.add("</g>")
+    return s
+
+
+TITLES = ["About me", "Proof", "My projects", "What I’m building", "Decisions I’d make again", "How I work",
+          "My skills", "Languages I use", "GitHub activity", "Recently shipped", "Research & recognition"]
+
+# From the resume on the portfolio site, plus the build stack behind the three products.
+SKILLS = [
+    ("PRODUCT", ["Product management", "Product strategy", "Product discovery", "PRDs", "Roadmaps",
+                 "Prioritisation", "Agile", "Metrics & A/B tests"]),
+    ("AI & ML", ["Python", "Machine learning", "RAG", "AI agents", "Prompt engineering", "XGBoost",
+                 "scikit-learn", "Optuna", "LangChain", "Fairness audits"]),
+    ("BUILD", ["TypeScript", "Next.js", "React", "Tailwind CSS", "Node.js", "FastAPI", "APIs",
+               "PostgreSQL", "Supabase", "Vercel", "AWS", "Vibe coding"]),
+    ("DATA", ["SQL", "Data analytics", "Pandas", "Power BI"]),
+    ("DESIGN", ["UI/UX design", "Design systems", "Figma", "Penpot"]),
+    ("LEADERSHIP", ["Stakeholder management", "Team management"]),
+]
 
 PRODUCTS = [
     ("invai", "InvAI", "The stockroom that thinks one step ahead.", "AI · SaaS · Supply chain", "In progress",
@@ -334,7 +390,7 @@ BUTTONS = [("work", "View my work", "arrow", True), ("resume", "Download resume"
 def main() -> None:
     os.makedirs(OUT, exist_ok=True)
     for theme, t in THEMES.items():
-        art = {"hero": hero(t), "proof": proof(t), "how": how(t), "footer": footer(t)}
+        art = {"hero": hero(t), "proof": proof(t), "how": how(t), "skills": skills(t), "about": about(t, theme), "footer": footer(t)}
         for n, (slug, *rest) in enumerate(PRODUCTS, 1):
             art[f"card-{slug}"] = product(t, n, *rest)
         for slug, label, icon, primary in BUTTONS:

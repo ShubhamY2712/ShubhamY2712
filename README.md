@@ -9,10 +9,6 @@
 </a>
 
 <p>
-  Product Intern at <b>Pinaka Intelligence</b> and final-year AI &amp; Data Science student. I lead three AI products end to end, from the messy problem to working software: <b>InvAI</b>, <b>CreditSaathi</b> and <b>Groundtruth</b>.
-</p>
-
-<p>
   <sub><b>Product Intern @ Pinaka Intelligence</b> &nbsp;·&nbsp; Open to AI PM / APM roles &nbsp;·&nbsp; Pune, India &nbsp;·&nbsp; 3 products shipped or in progress</sub>
 </p>
 
@@ -25,7 +21,22 @@
 
 <br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-01-dark.svg" /><img src="./assets/v2/title-01-light.svg" alt="Proof" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-01-dark.svg" /><img src="./assets/v2/title-01-light.svg" alt="About me" /></picture></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/about-dark.svg" />
+  <img src="./assets/v2/about-light.svg" width="100%" alt="Illustration from my portfolio: me at my desk, sketching product wireframes." />
+</picture>
+
+I'm a **Product Intern at Pinaka Intelligence**, an AI-native decision intelligence and automation company, and a final-year B.Tech student in AI &amp; Data Science in Pune.
+
+I'm drawn to problems where people have stopped trusting the numbers: stock that expires on the shelf, good borrowers a credit score can't see, city data that disagrees with itself. I start with the user, write the trade-off down, and then build the product myself, so every decision gets tested in working software rather than in a slide.
+
+What I bring to a team: product discovery and PRDs, prioritisation and metrics, ML evaluation and fairness checks, and full-stack builds with tests.
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-02-dark.svg" /><img src="./assets/v2/title-02-light.svg" alt="Proof" /></picture></h3>
 
 <a href="https://shubhamyawalkar.vercel.app/projects">
   <picture>
@@ -38,7 +49,7 @@
 
 <br /><br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-02-dark.svg" /><img src="./assets/v2/title-02-light.svg" alt="Selected work" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-03-dark.svg" /><img src="./assets/v2/title-03-light.svg" alt="My projects" /></picture></h3>
 
 <a href="https://shubhamyawalkar.vercel.app/projects?product=invai">
   <picture>
@@ -89,9 +100,35 @@
 
 <sub><a href="https://groundtruth-bay.vercel.app"><b>Live app ↗</b></a> &nbsp;·&nbsp; <a href="https://shubhamyawalkar.vercel.app/projects?product=groundtruth">Case study</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Groundtruth">Repo</a> &nbsp;·&nbsp; <a href="https://github.com/ShubhamY2712/Groundtruth/blob/main/docs/Groundtruth-deck.pdf">Deck</a></sub>
 
-<br /><br />
+<br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-03-dark.svg" /><img src="./assets/v2/title-03-light.svg" alt="Decisions I'd make again" /></picture></h3>
+<details>
+  <summary><b>More projects</b></summary>
+  <br />
+
+| Project | What it is | Links |
+| :-- | :-- | :-- |
+| **CineMate** | An AI curator that picks what to watch next in India. It ranks titles by your taste, grounds every pick in TMDB data so it doesn't make things up, and pings you when a release lands. | [Live app](https://cinemate-shubham.vercel.app/) · [Repo](https://github.com/ShubhamY2712/cinemate) |
+| **Content Radar** | An AI research agent that benchmarks a brand's competitors' ads and posts on 54 creative parameters and suggests what to post next. | [Repo](https://github.com/ShubhamY2712/content-radar) |
+| **Content Forge** | Turns a Content Radar idea into a short ad video. Version 1 plans and sources the video; producing it is next. | [Repo](https://github.com/ShubhamY2712/content-forge) |
+| **LearnLegal** | A platform that teaches children their legal rights. Best Social Impact Award, HackVerse 2025. | [Live site](https://dev-bash-mu.vercel.app/) · [Repo](https://github.com/ShubhamY2712/LearnLegal-Website) |
+| **Blinkit sales analysis** | A Power BI dashboard over 8,500+ sales records that shows which outlets and product categories drive sales. | [Repo](https://github.com/ShubhamY2712/Blinkit-Sales-Analysis-PowerBI) |
+| **Portfolio** | My portfolio site, with case studies, my resume and the art you see on this page. | [Live site](https://shubhamyawalkar.vercel.app/) · [Repo](https://github.com/ShubhamY2712/Portfolio) |
+
+</details>
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-04-dark.svg" /><img src="./assets/v2/title-04-light.svg" alt="What I'm building" /></picture></h3>
+
+| Now | Next | Later |
+| :-- | :-- | :-- |
+| Product Intern at Pinaka Intelligence<br /><sub>Product, Growth &amp; Technology</sub> | Take InvAI's AI Co-Pilot from plan to pilot | Full-time AI PM / APM role from 2027 |
+| Final year, B.Tech AI &amp; Data Science | Publish CreditSaathi results<br /><sub>IEEE SANKALP 2027</sub> | Grow Groundtruth with more cities and sources |
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-05-dark.svg" /><img src="./assets/v2/title-05-light.svg" alt="Decisions I'd make again" /></picture></h3>
 
 | Decision | Context | Trade-off I accepted | What it led to |
 | :-- | :-- | :-- | :-- |
@@ -101,7 +138,7 @@
 
 <br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-04-dark.svg" /><img src="./assets/v2/title-04-light.svg" alt="How I work" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-06-dark.svg" /><img src="./assets/v2/title-06-light.svg" alt="How I work" /></picture></h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/how-dark.svg" />
@@ -115,16 +152,41 @@
 
 <br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-05-dark.svg" /><img src="./assets/v2/title-05-light.svg" alt="Now, Next, Later" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-07-dark.svg" /><img src="./assets/v2/title-07-light.svg" alt="My skills" /></picture></h3>
 
-| Now | Next | Later |
-| :-- | :-- | :-- |
-| Product Intern at Pinaka Intelligence<br /><sub>Product, Growth &amp; Technology</sub> | Take InvAI's AI Co-Pilot from plan to pilot | Full-time AI PM / APM role from 2027 |
-| Final year, B.Tech AI &amp; Data Science | Publish CreditSaathi results<br /><sub>IEEE SANKALP 2027</sub> | Grow Groundtruth with more cities and sources |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/v2/skills-dark.svg" />
+  <img src="./assets/v2/skills-light.svg" width="100%" alt="My skills. Product: product management, product strategy, product discovery, PRDs, roadmaps, prioritisation, Agile, metrics and A/B tests. AI and ML: Python, machine learning, RAG, AI agents, prompt engineering, XGBoost, scikit-learn, Optuna, LangChain, fairness audits. Build: TypeScript, Next.js, React, Tailwind CSS, Node.js, FastAPI, APIs, PostgreSQL, Supabase, Vercel, AWS, vibe coding. Data: SQL, data analytics, Pandas, Power BI. Design: UI/UX design, design systems, Figma, Penpot. Leadership: stakeholder management, team management." />
+</picture>
+
+<sub>From my <a href="https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf">resume</a>, plus the stack behind InvAI, CreditSaathi and Groundtruth.</sub>
+
+<br /><br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-08-dark.svg" /><img src="./assets/v2/title-08-light.svg" alt="Languages I use" /></picture></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/languages-light.svg" width="100%" alt="Languages across my public repositories, by code size. Updated automatically." />
+</picture>
 
 <br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-06-dark.svg" /><img src="./assets/v2/title-06-light.svg" alt="Recently shipped" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-09-dark.svg" /><img src="./assets/v2/title-09-light.svg" alt="GitHub activity" /></picture></h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-light.svg" width="100%" alt="My contribution graph for the last 12 months, with my longest and current streaks. Updated automatically." />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-dark.svg" />
+  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-light.svg" width="100%" alt="Build activity from my public GitHub: commits, pull requests, issues, public repositories and contributions over the last 12 months." />
+</picture>
+
+<br />
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-10-dark.svg" /><img src="./assets/v2/title-10-light.svg" alt="Recently shipped" /></picture></h3>
 
 <sub>Updated automatically from my public GitHub activity.</sub>
 
@@ -159,7 +221,7 @@
 
 <br />
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-07-dark.svg" /><img src="./assets/v2/title-07-light.svg" alt="Research &amp; recognition" /></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-11-dark.svg" /><img src="./assets/v2/title-11-light.svg" alt="Research &amp; recognition" /></picture></h3>
 
 - **Co-author**, "The Impact of AI in the Indian Economy" · Sep 2025
 - **CreditSaathi paper** submitted to IEEE SANKALP 2027
@@ -168,26 +230,6 @@
 - **Innovation and Creativity Award** · ADYPU NSS Unit, 2024–25
 - **Outreach Coordinator, NSS** · led 200 volunteers, 2025–26
 - **President, Literature Club** · 2023–25
-
-<br />
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-08-dark.svg" /><img src="./assets/v2/title-08-light.svg" alt="Toolbox" /></picture></h3>
-
-| Area | Tools |
-| :-- | :-- |
-| **Product** | Discovery, PRDs, roadmaps, prioritisation, metrics and A/B thinking, Figma |
-| **AI / ML** | Python, XGBoost, scikit-learn, Optuna, fairness audits, RAG, LangChain, prompt engineering |
-| **Build** | TypeScript, Next.js, React, Tailwind CSS, Node.js, FastAPI, PostgreSQL, Supabase, Vercel, AWS |
-| **Data** | SQL, Pandas, Power BI |
-
-<br />
-
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/v2/title-09-dark.svg" /><img src="./assets/v2/title-09-light.svg" alt="Build activity" /></picture></h3>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-dark.svg" />
-  <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/stats-light.svg" width="100%" alt="Build activity from my public GitHub: commits, pull requests, issues, public repositories and contributions over the last 12 months." />
-</picture>
 
 <br /><br />
 
