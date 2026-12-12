@@ -40,30 +40,19 @@
   <a href="https://github.com/ShubhamY2712/InvAi" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
 </p>
 
-<details>
-  <summary><b>Key decision: trust first, AI second</b></summary>
-  <br />
-  The tempting place to start was the AI Co-Pilot. I sequenced it last. An assistant that reorders from wrong numbers loses a shopkeeper's trust for good, so Phase 1 had one job: make stock numbers impossible to get wrong. That meant selling the soonest-expiring batch first, exact decimals for money and weight, and a stock ledger the database refuses to let anyone edit.
-</details>
-
 <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-creditsaathi-night.svg" />
-    <img src="./assets/work-creditsaathi-day.svg" width="100%" alt="CreditSaathi, prototype. AI that reads trust where banks see blanks. Alternative credit scoring for gig workers and MSMEs, with a fairness audit built in. 2.4 times more repayers approved. 233,154 real borrowers. 16 times more no-score repayers approved." />
+    <img src="./assets/work-creditsaathi-day.svg" width="100%" alt="CreditSaathi, live prototype. AI that reads trust where banks see blanks. Alternative credit scoring for gig workers and MSMEs, with a fairness audit built in. 2.4 times more repayers approved. 233,154 real borrowers. 16 times more no-score repayers approved." />
   </picture>
 </a>
 
 <p>
   <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi" title="Case study"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-case-night.svg" /><img src="./assets/btn-case-day.svg" height="44" alt="Case study" /></picture></a>
+  <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi" title="Live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-night.svg" /><img src="./assets/btn-live-day.svg" height="44" alt="Live app" /></picture></a>
   <a href="https://github.com/ShubhamY2712/Creditsaathi" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
   <a href="https://github.com/ShubhamY2712/Creditsaathi/blob/main/ml/reports/MODEL_CARD.md" title="Model card"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-model-night.svg" /><img src="./assets/btn-model-day.svg" height="44" alt="Model card" /></picture></a>
 </p>
-
-<details>
-  <summary><b>Key decision: fairness gets tested, not assumed</b></summary>
-  <br />
-  Three rules shaped the model. Age, state and group details never go in; they're used only to audit it. Common-sense limits are locked: more missed payments or more debt can never raise a score. And every comparison holds risk equal, so a higher approval rate means better decisions, not looser lending.
-</details>
 
 <a href="https://shubhamyawalkar.vercel.app/work/groundtruth">
   <picture>
@@ -77,12 +66,6 @@
   <a href="https://groundtruth-bay.vercel.app" title="Live app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-night.svg" /><img src="./assets/btn-live-day.svg" height="44" alt="Live app" /></picture></a>
   <a href="https://github.com/ShubhamY2712/Groundtruth" title="Code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-code-night.svg" /><img src="./assets/btn-code-day.svg" height="44" alt="Code" /></picture></a>
 </p>
-
-<details>
-  <summary><b>Key decision: when sources disagree, show both, never average</b></summary>
-  <br />
-  Averaging two conflicting numbers looks tidy but hides the risk. I chose transparency over one neat answer: Groundtruth shows every value, explains which one it uses by default and why, flags sources with commercial interests, and counts unverified or draft incentives as ₹0. Ask follows the same rule: it answers from your plan and the sourced facts, and says so when the data isn't there.
-</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-night.svg" /><img src="./assets/divider-day.svg" width="100%" alt="" /></picture>
 
@@ -114,14 +97,8 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-night.svg" />
-  <img src="./assets/skills-day.svg" width="100%" alt="Product: Product Management, Product Strategy, Agile (Scrum), Stakeholder Management, Data Analytics, Figma. Build: Python, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS, FastAPI, Node.js, PostgreSQL, Supabase, Vercel, Git and GitHub. AI and data: Machine Learning, RAG, LangChain, Prompt Engineering, XGBoost, Power BI, AWS." />
+  <img src="./assets/skills-day.svg" width="100%" alt="Product: Product Management, Product Strategy, Agile (Scrum), Stakeholder Management, Data Analytics, Figma. Build: Python, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS, FastAPI, Node.js, PostgreSQL, Supabase, Vercel, Git and GitHub. AI and data: Machine Learning, RAG, LangChain, Prompt Engineering, XGBoost, Power BI, AWS. Also explored: Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Docker, Kubernetes, Google Cloud, Redis." />
 </picture>
-
-<details>
-  <summary><b>Also explored</b></summary>
-  <br />
-  Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Docker, Kubernetes, Google Cloud, Redis
-</details>
 
 <a href="https://shubhamyawalkar.vercel.app/#ask">
   <picture>
@@ -146,10 +123,12 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg" />
-  <img src="./assets/footer-day.svg" width="100%" alt="Let's understand, shape, design, build, test and ship what people trust. Open to AI Product Manager, Business Analyst and technical AI roles." />
-</picture>
+<a href="https://shubhamyawalkar.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg" />
+    <img src="./assets/footer-day.svg" width="100%" alt="Let's connect. Let's understand, shape, design, build, test and ship what people trust. From a messy problem to a product people trust. Email: work.shubhamyawalkar@gmail.com. Designed and built with a lot of cutting chai. Finding the problem behind the problem." />
+  </picture>
+</a>
 
 <p align="center">
   <a href="mailto:work.shubhamyawalkar@gmail.com" title="Email me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-night.svg" /><img src="./assets/btn-email-day.svg" height="44" alt="Email" /></picture></a>
