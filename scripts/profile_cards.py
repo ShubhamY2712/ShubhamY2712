@@ -90,14 +90,18 @@ def frame(t: dict, w: int, h: int) -> str:
 def stats_card(user: dict, theme: str) -> str:
     t = THEMES[theme]
     cc: dict = user["contributionsCollection"]
-    stars: int = sum(r["stargazerCount"] for r in user["repositories"]["nodes"])
+    days = [d["contributionCount"] for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
+    longest, run = 0, 0
+    for c in days:  # longest run of consecutive days with at least one contribution, in the last year
+        run = run + 1 if c else 0
+        longest = max(longest, run)
     rows = [
         ("Contributions (last 12 months)", cc["contributionCalendar"]["totalContributions"]),
         ("Commits (last 12 months)", cc["totalCommitContributions"] + cc["restrictedContributionsCount"]),
         ("Pull requests", user["pullRequests"]["totalCount"]),
         ("Issues opened", user["issues"]["totalCount"]),
         ("Public repositories", user["repositories"]["totalCount"]),
-        ("Stars earned", stars),
+        ("Longest streak", f"{longest} day{'s' if longest != 1 else ''}"),
     ]
     W, H = 1200, 330
     out = []
@@ -107,7 +111,7 @@ def stats_card(user: dict, theme: str) -> str:
         out.append(
             f'<rect x="{x}" y="{y}" width="360" height="58" rx="12" fill="{t["panel2"]}" stroke="{t["line"]}"/>'
             f'<text x="{x + 20}" y="{y + 37}" class="lbl">{escape(label)}</text>'
-            f'<text x="{x + 340}" y="{y + 39}" class="val" text-anchor="end">{fmt(value)}</text>'
+            f'<text x="{x + 340}" y="{y + 39}" class="val" text-anchor="end">{value if isinstance(value, str) else fmt(value)}</text>'
         )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub stats for {USER}">
   <title>GitHub stats</title>
