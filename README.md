@@ -97,7 +97,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-night.svg" />
-  <img src="./assets/skills-day.svg" width="100%" alt="Product: Product Management, Product Strategy, Agile (Scrum), Stakeholder Management, Data Analytics, Figma. Build: Python, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS, FastAPI, Node.js, PostgreSQL, Supabase, Vercel, Git and GitHub. AI and data: Machine Learning, RAG, LangChain, Prompt Engineering, XGBoost, Power BI, AWS. Familiar with: Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Docker, Kubernetes, Google Cloud, Redis." />
+  <img src="./assets/skills-day.svg" width="100%" alt="Product: Product Management, Product Strategy, Product Discovery, Agile (Scrum), Stakeholder Management, Team Management, Data Analytics. Design: UI/UX Design, Design Systems, Figma, Penpot. Build: Python, TypeScript, JavaScript, SQL, Next.js, React, Tailwind CSS, FastAPI, Node.js, APIs, PostgreSQL, Supabase, Vercel, Git and GitHub. AI and data: Machine Learning, AI Agents, RAG, LangChain, Prompt Engineering, XGBoost, Power BI, AWS. Familiar with: Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Docker, Kubernetes, Google Cloud, Redis." />
 </picture>
 
 <a href="https://shubhamyawalkar.vercel.app/#ask">
