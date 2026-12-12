@@ -129,13 +129,3 @@
     <img src="./assets/footer-day.svg" width="100%" alt="Let's connect. Let's understand, shape, design, build, test and ship what people trust. From a messy problem to a product people trust. Email: work.shubhamyawalkar@gmail.com. Designed and built with a lot of cutting chai. Finding the problem behind the problem." />
   </picture>
 </a>
-
-<p align="center">
-  <a href="mailto:work.shubhamyawalkar@gmail.com" title="Email me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-night.svg" /><img src="./assets/btn-email-day.svg" height="44" alt="Email" /></picture></a>
-  <a href="https://linkedin.com/in/shubham-yawalkar" title="Connect on LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-night.svg" /><img src="./assets/btn-linkedin-day.svg" height="44" alt="LinkedIn" /></picture></a>
-  <a href="https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf" title="Download my resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-night.svg" /><img src="./assets/btn-resume-day.svg" height="44" alt="Resume" /></picture></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShubhamY2712&label=Profile%20views&color=B64927&labelColor=0D1735&style=flat-square" alt="Profile views" />
-</p>
