@@ -153,16 +153,17 @@ def title(t, words) -> Svg:
 
 
 def project(t, name, tagline, kind, status, metric, caption) -> Svg:
-    s = Svg(W, 172, f"{name}: {tagline} {status}. {metric} {' '.join(caption)}.", t)
+    # Supporting text is set large because GitHub shrinks the whole image to about half on a phone.
+    s = Svg(W, 188, f"{name}: {tagline} {status}. {metric} {' '.join(caption)}.", t)
     s.add(f'<line x1="0" x2="{W}" y1=".5" y2=".5" stroke="{t["line"]}"/>')
-    sw = measure(status.upper(), "I", 12, 600, 1.8)
-    s.text(0, 42, status.upper(), "I", 12, 600, "live" if status == "Live" else "rust", ls=1.8)
-    s.text(sw + 10, 42, "·  " + kind.upper(), "I", 12, 600, "soft", ls=1.8)
-    s.text(-1, 98, name, "F", 46, 600)
-    s.text(0, 136, tagline, "FI", 22, 400, "soft")
-    s.text(W, 100, metric, "F", 56, 600, "rust", anchor="end")
+    sw = measure(status.upper(), "I", 15, 600, 1.8)
+    s.text(0, 44, status.upper(), "I", 15, 600, "live" if status == "Live" else "rust", ls=1.8)
+    s.text(sw + 4, 44, "· " + kind.upper(), "I", 15, 600, "soft", ls=1.8)
+    s.text(-1, 104, name, "F", 50, 600)
+    s.text(0, 148, tagline, "FI", 28, 400, "soft")
+    s.text(W - 2, 104, metric, "F", 58, 600, "rust", anchor="end")
     for i, line in enumerate(caption):
-        s.text(W, 128 + i * 21, line, "I", 15, 400, "soft", anchor="end")
+        s.text(W - 2, 138 + i * 26, line, "I", 19, 400, "soft", anchor="end")
     return s
 
 

@@ -103,21 +103,21 @@ def activity_card(user: dict, t: dict, theme: str) -> Svg:
     cell, gap = 13, 3
     step = cell + gap
     x0 = W - len(weeks) * step + gap  # right-aligned, so the newest week sits at the edge
-    y0 = 26
+    y0 = 30
     label = (f"Contribution graph: {total:,} contributions in the last 12 months. "
              f"Longest streak {longest} days, current streak {current} days.")
-    s = Svg(W, y0 + 7 * step + 44, label, t)
+    s = Svg(W, y0 + 7 * step + 48, label, t)
     for i, w in enumerate(weeks):  # month names, over the first week of each month
         first = dt.date.fromisoformat(w["contributionDays"][0]["date"])
         if first.day <= 7 and i < len(weeks) - 2:
-            s.text(x0 + i * step, y0 - 10, first.strftime("%b"), "I", 12, 400, "soft")
+            s.text(x0 + i * step, y0 - 10, first.strftime("%b"), "I", 15, 400, "soft")
     for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-        s.text(x0 - 8, y0 + row * step + 10, name, "I", 11, 400, "soft", anchor="end")
+        s.text(x0 - 8, y0 + row * step + 10, name, "I", 14, 400, "soft", anchor="end")
     for i, w in enumerate(weeks):
         for d in w["contributionDays"]:
             s.add(f'<rect x="{x0 + i * step}" y="{y0 + d["weekday"] * step}" width="{cell}" height="{cell}" rx="3" fill="{ramp[shade.get(d["date"], 0)]}">'
                   f'<title>{d["contributionCount"]} on {d["date"]}</title></rect>')
-    s.text(0, y0 + 7 * step + 36, f"{total:,} contributions in the last year  ·  longest streak {longest} days", "I", 14, 400, "soft")
+    s.text(0, y0 + 7 * step + 36, f"{total:,} contributions in the last year  ·  longest streak {longest} days", "I", 19, 400, "soft")
     return s
 
 
@@ -145,7 +145,18 @@ def languages_card(user: dict, t: dict, theme: str) -> Svg:
     total = total or 1
     shares = [(name, size / total * 100) for name, size in langs]
     label = f"Languages across {repos} public repositories, by code size: " + ", ".join(f"{n} {p:.1f}%" for n, p in shares) + "."
-    s = Svg(W, 74, label, t)
+    fs = 20  # large, because GitHub shrinks the card to about half on a phone
+    entries = []
+    for k, (name, pct) in enumerate(shares):
+        nw, share = measure(name, "I", fs, 500), f"{pct:.1f}%"
+        entries.append((k, name, share, nw, 20 + nw + 8 + measure(share, "I", fs, 400)))
+    rows, row, used = [], [], 0  # wrap the legend onto a second row when it does not fit
+    for e in entries:
+        if row and used + e[4] > W:
+            rows.append(row); row, used = [], 0
+        row.append(e); used += e[4] + 34
+    rows.append(row)
+    s = Svg(W, 40 + 36 * len(rows), label, t)
     bh = 10  # one stacked bar, with a hairline gap between languages
     s.add(f'<clipPath id="bar"><rect width="{W}" height="{bh}" rx="5"/></clipPath><g clip-path="url(#bar)">')
     x = 0
@@ -154,13 +165,13 @@ def languages_card(user: dict, t: dict, theme: str) -> Svg:
         s.add(f'<rect x="{x:.2f}" width="{max(w - 2, 1):.2f}" height="{bh}" fill="{LANG[theme][k]}"/>')
         x += w
     s.add("</g>")
-    cx = 0  # legend: one row, each entry as wide as its words
-    for k, (name, pct) in enumerate(shares):
-        nw, share = measure(name, "I", 15, 500), f"{pct:.1f}%"
-        s.add(f'<circle cx="{cx + 5}" cy="52" r="5" fill="{LANG[theme][k]}"/>')
-        s.text(cx + 16, 57, name, "I", 15, 500)
-        s.text(cx + 16 + nw + 7, 57, share, "I", 15, 400, "soft")
-        cx += 16 + nw + 7 + measure(share, "I", 15, 400) + 30
+    for r, row in enumerate(rows):
+        cx, cy = 0, 50 + 36 * r
+        for k, name, share, nw, ew in row:
+            s.add(f'<circle cx="{cx + 6}" cy="{cy}" r="6" fill="{LANG[theme][k]}"/>')
+            s.text(cx + 20, cy + 7, name, "I", fs, 500)
+            s.text(cx + 20 + nw + 8, cy + 7, share, "I", fs, 400, "soft")
+            cx += ew + 34
     return s
 
 
