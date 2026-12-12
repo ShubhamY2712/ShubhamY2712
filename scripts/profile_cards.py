@@ -4,7 +4,7 @@ in a day and a night version that match the portfolio (paper and ink by day, nav
 Run by .github/workflows/snake.yml. Uses only the Python standard library and the
 workflow's built-in GITHUB_TOKEN, so nothing depends on third-party card services.
 Fonts come from scripts/card_fonts.css (Fraunces and Inter, subset to ASCII) and the
-mascot from assets/mascot-icon-<theme>.webp, both embedded so GitHub can show them.
+mascot from assets/mascot-<theme>.webp, both embedded so GitHub can show them.
 
 Usage: python3 scripts/profile_cards.py <output-folder>
 """
@@ -77,7 +77,7 @@ def fonts() -> str:
 
 
 def mascot(theme: str) -> str:
-    with open(os.path.join(ROOT, "assets", f"mascot-icon-{theme}.webp"), "rb") as f:
+    with open(os.path.join(ROOT, "assets", f"mascot-{theme}.webp"), "rb") as f:
         return "data:image/webp;base64," + base64.b64encode(f.read()).decode()
 
 
@@ -119,7 +119,7 @@ def stats_card(user: dict, theme: str) -> str:
   {frame(t, W, H)}
   <text x="44" y="70" class="title">GitHub stats</text>
   {''.join(out)}
-  <image href="{mascot(theme)}" x="880" y="64" width="240" height="240"/>
+  <image href="{mascot(theme)}" x="905" y="40" width="200" height="265"/>
 </svg>
 """
 

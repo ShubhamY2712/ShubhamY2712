@@ -15,8 +15,6 @@
   <a href="https://shubhamyawalkar.vercel.app/Shubham-Yawalkar-AIPM-Resume.pdf" title="Download my resume"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-resume-night.svg" /><img src="./assets/btn-resume-day.svg" height="44" alt="Resume" /></picture></a>
 </p>
 
-<br />
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-impact-night.svg" /><img src="./assets/h-impact-day.svg" width="100%" alt="Where I've made an impact. Industry experience. Hands-on building. Published research." /></picture>
 
 <a href="https://shubhamyawalkar.vercel.app/#credentials">
@@ -48,8 +46,6 @@
   The tempting place to start was the AI Co-Pilot. I sequenced it last. An assistant that reorders from wrong numbers loses a shopkeeper's trust for good, so Phase 1 had one job: make stock numbers impossible to get wrong. That meant selling the soonest-expiring batch first, exact decimals for money and weight, and a stock ledger the database refuses to let anyone edit.
 </details>
 
-<br />
-
 <a href="https://shubhamyawalkar.vercel.app/work/creditsaathi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/work-creditsaathi-night.svg" />
@@ -68,8 +64,6 @@
   <br />
   Three rules shaped the model. Age, state and group details never go in; they're used only to audit it. Common-sense limits are locked: more missed payments or more debt can never raise a score. And every comparison holds risk equal, so a higher approval rate means better decisions, not looser lending.
 </details>
-
-<br />
 
 <a href="https://shubhamyawalkar.vercel.app/work/groundtruth">
   <picture>
@@ -94,8 +88,16 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-more-night.svg" /><img src="./assets/h-more-day.svg" width="100%" alt="More I've built." /></picture>
 
-- **[CineMate](https://github.com/ShubhamY2712/cinemate)**: an AI OTT watchlist curator for India that ranks shows by your taste and only recommends what's really on Indian platforms.
-- **Content Radar + Content Forge**: two AI agents. [Radar](https://github.com/ShubhamY2712/content-radar) benchmarks competitors' ads on 54 creative parameters and suggests ideas; [Forge](https://github.com/ShubhamY2712/content-forge) turns an idea into a short ad video.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/more-night.svg" />
+  <img src="./assets/more-day.svg" width="100%" alt="CineMate: an AI OTT watchlist curator for India that ranks shows by your taste and only recommends what's really on Indian platforms. Content Radar + Forge: two AI agents. Radar benchmarks competitors' ads on 54 creative parameters and suggests ideas; Forge turns an idea into a short ad video." />
+</picture>
+
+<p>
+  <a href="https://github.com/ShubhamY2712/cinemate" title="CineMate code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-cinemate-night.svg" /><img src="./assets/btn-cinemate-day.svg" height="44" alt="CineMate code" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-radar" title="Content Radar code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-radar-night.svg" /><img src="./assets/btn-radar-day.svg" height="44" alt="Content Radar code" /></picture></a>
+  <a href="https://github.com/ShubhamY2712/content-forge" title="Content Forge code"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-forge-night.svg" /><img src="./assets/btn-forge-day.svg" height="44" alt="Content Forge code" /></picture></a>
+</p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-night.svg" /><img src="./assets/divider-day.svg" width="100%" alt="" /></picture>
 
@@ -121,12 +123,10 @@
   Pandas, NumPy, scikit-learn, PyTorch, Matplotlib, Plotly, Docker, Kubernetes, Google Cloud, Redis
 </details>
 
-<br />
-
 <a href="https://shubhamyawalkar.vercel.app/#ask">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ask-night.svg" />
-    <img src="./assets/ask-day.svg" width="100%" alt="Ask Shubham, my AI portfolio assistant. I read all of Shubham's work over cutting chai, so you don't have to. Try: how does he decide what to build?" />
+    <img src="./assets/ask-day.svg" width="100%" alt="Ask Shubham, my AI portfolio assistant. Curious about Shubham's work, projects, experience, skills, product thinking or learnings? Ask away; every answer comes straight from this portfolio. I read all of Shubham's work over cutting chai, so you don't have to." />
   </picture>
 </a>
 
@@ -144,7 +144,7 @@
   <img src="https://raw.githubusercontent.com/ShubhamY2712/ShubhamY2712/output/activity-day.svg" width="100%" alt="Contribution activity over the last 31 days" />
 </picture>
 
-<br /><br />
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-night.svg" />
