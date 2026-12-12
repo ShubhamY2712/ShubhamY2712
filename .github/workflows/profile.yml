@@ -11,7 +11,7 @@ on:
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches: [main, readme-v2]  # readme-v2 only so the new cards can be checked before the merge; drop it at merge
+    branches: [main]
 
 concurrency: profile
 
